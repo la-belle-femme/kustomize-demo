@@ -18,8 +18,9 @@ configMapGenerator:
   - name: webapp-config
     behavior: replace
     literals:
-    - database_url=postgres://staging-db:5432/webapp
+    - database_url=postgres://staging-db:5432/webapp_staging
     - log_level=WARN
     - cache_ttl=600
+    - feature_flag=enabled
 
     
